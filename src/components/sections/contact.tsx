@@ -1,6 +1,7 @@
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
     File01Icon,
+    Github01Icon,
     GithubIcon,
     Linkedin01Icon,
     Mail01Icon,
@@ -58,6 +59,14 @@ export function Contact() {
                     rel="noreferrer"
                 >
                     <HugeiconsIcon icon={GithubIcon} /> GitHub
+                </a>
+                <a
+                    className={buttonVariants({ variant: "outline" })}
+                    href={profile.links.githubWork}
+                    target="_blank"
+                    rel="noreferrer"
+                >
+                    <HugeiconsIcon icon={Github01Icon} /> GitHub (Work)
                 </a>
             </div>
         </Reveal>
